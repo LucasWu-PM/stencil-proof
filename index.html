@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file: 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Stencil Proof · R18</title>
+<style>
+:root{--paper:#f4f2e9;--ink:#162b30;--ash:#54625f;--rule:#c7ccc1;--mint:#abe6cf;--jade:#12624e;--blush:#ffbe98;--flame:#963609;--white:#fffef8;--mon:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.52 Arial,"Microsoft YaHei",sans-serif}header,main{max-width:1180px;width:92%;margin:auto}
+header,.strip,.brand,.key,.key>span,footer{display:flex;align-items:center}
+header{padding:22px 0;border-bottom:1px solid var(--ink);gap:20px}
+.brand{font-weight:800;letter-spacing:-.04em;font-size:23px;gap:10px}.brand svg{width:34px}.edition{margin-left:auto}
+small,label,dt{font:600 12px/1.4 var(--mon);letter-spacing:.055em;text-transform:uppercase}
+button,select{font:inherit;font-weight:600;color:inherit;border:1px solid var(--rule);background:transparent;cursor:pointer;border-radius:6px;min-height:40px;padding:6px 14px}
+button:hover,select:hover{border-color:var(--ink);background:#e9eee4}
+button:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #276ac4;outline-offset:3px}
+#lang{font-size:14px;min-width:72px}
+.intro{display:grid;grid-template-columns:3fr 2fr;gap:34px;align-items:center;margin:32px auto 24px}
+h1{font:normal clamp(38px,5.3vw,78px)/1.03 Georgia,"STSong","SimSun",serif;letter-spacing:-.065em;margin:0}
+:lang(zh-Hans) h1{font-size:clamp(34px,4.2vw,58px);letter-spacing:-.035em}
+p{margin:0;color:#465754}#dek{max-width:46ch}
+.tickets{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:15px}
+.tickets button{text-align:left;border:1px solid #acb7ad;padding:12px 17px}
+.tickets b{font-size:17px;line-height:1.2;display:block;margin-top:5px;letter-spacing:-.025em}
+.tickets button[aria-pressed=true],#edits button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+.tickets button[aria-pressed=true] small{color:var(--mint)}
+.work{display:grid;grid-template-columns:1.1fr 1fr;gap:18px;margin-bottom:20px}
+.board,.brief,details{border:1px solid var(--rule);border-radius:9px;background:var(--white);padding:23px}
+.board,.brief{display:flex;flex-direction:column}.board{background:#e6ebe1}
+.strip,.key,footer{justify-content:space-between;gap:12px}
+.strip strong{letter-spacing:-.025em;font-size:19px}
+.strip small{color:var(--ash)}.canvas{display:grid;place-items:center;flex:1;min-width:0}
+.canvas svg{display:block;width:100%;max-width:530px}
+.key{gap:10px;flex-wrap:wrap;margin:6px 0 18px;font-size:13px;color:#3a504b}.key>span{gap:6px}.key i{display:inline-block;width:12px;height:12px;border-radius:2px}
+.ink{background:var(--ink)}.loose{background:repeating-linear-gradient(45deg,#ffbe98,#ffbe98 2px,#b8582c 2px,#b8582c 3px)}.safe{background:var(--mint);border:1px solid var(--jade)}
+.count{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #b8c4ba;padding-top:15px;gap:13px}
+.count small,.count b{display:block}.count small{font-size:11px;color:var(--ash)}.count b{font:600 32px/1.2 var(--mon);letter-spacing:-.05em;margin-top:6px}
+#ticket{color:var(--jade)}#body{font-size:15px;margin:12px 0 18px}
+.result{border-radius:5px;padding:14px 16px;display:grid;grid-template-columns:auto 1fr;gap:15px;align-items:start;margin-bottom:19px;background:#e7e7d3}
+.result strong{font:700 17px/1.5 var(--mon)}.result span{font-size:15px}.result[data-state=PASS]{background:#d5f3e7;color:#145043}.result[data-state=HOLD]{background:#ffdfc9;color:#803009}
+select{width:100%;margin:8px 0 13px;font-size:15px;min-height:44px;background:var(--white)}.link{padding:0 2px;min-height:36px;border-color:transparent;text-decoration:underline;text-underline-offset:4px;font-size:14px;color:var(--jade)}
+#edits{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:5px}#edits button{font-size:14px;padding:8px 5px}
+.suggest{border-top:1px dashed var(--rule);margin-top:18px;padding-top:14px;font-size:14px;color:#3d534e}
+details{margin:9px 0;padding:14px 22px}summary{font-weight:600;cursor:pointer}details p{margin-top:13px}
+dl{display:grid;grid-template-columns:130px 1fr;gap:8px;font:13px/1.4 var(--mon)}dd{margin:0;overflow-wrap:anywhere}
+a{color:var(--jade);display:inline-block;margin-right:16px;padding:6px 0;text-underline-offset:3px}
+code{display:block;background:var(--paper);padding:12px;margin-top:12px;overflow-wrap:anywhere}#sampler{position:absolute;pointer-events:none;opacity:0}footer{color:var(--ash);font-size:14px;padding:12px 0 26px}footer span{max-width:76ch}footer button{flex-shrink:0}
+@media(max-width:850px){.intro{display:block}#dek{margin-top:12px;max-width:none}.tickets{grid-template-columns:1fr 1fr}.work{grid-template-columns:1fr}.board,.brief{padding:17px}.canvas svg{max-width:410px}.tickets b{font-size:15px}.tickets button{padding:10px 11px}.key{justify-content:flex-start;gap:15px}dl{display:block}dd{margin:3px 0 12px}footer{align-items:flex-start;flex-direction:column}}
+@media(max-width:550px){.edition{display:none}header{justify-content:space-between;padding:13px 0}.intro{margin:21px 0}.count b{font-size:26px}.count small{font-size:10px}.key{gap:7px;font-size:12px}.result{grid-template-columns:1fr;gap:4px}.work{gap:10px}.strip strong{font-size:17px}details{padding:12px}.brand{font-size:21px}#edits button{font-size:13px}}
+@media print{*{print-color-adjust:exact}header,main{width:100%}.intro{margin:16px 0}h1{font-size:35px}.tickets button[aria-pressed=false],button#lang,button#print,.link,details{display:none}.tickets{display:block}#edits button[aria-pressed=false]{display:none}.work{grid-template-columns:1fr 1fr;gap:9px}.board,.brief{padding:12px;break-inside:avoid}.count b{font-size:20px}.strip strong{font-size:16px}}
+</style>
+<header>
+  <div class="brand"><svg aria-hidden="true" viewBox="0 0 42 36"><path d="M18 5H5V31H37V5H24" fill="none" stroke="currentColor" stroke-width="8"/></svg>Stencil Proof</div>
+  <small class="edition" data-en="R18   /   PRINT &amp; CUT" data-zh="R18   /   印刷与镂空">R18   /   PRINT &amp; CUT</small>
+  <button id="lang" type="button" lang="zh-Hans" aria-label="切换到中文">中文</button>
+</header>
+<main>
+  <div class="intro">
+    <h1 data-en="Will the centre stay?" data-zh="中间这块，留得住吗？">Will the centre stay?</h1>
+    <p id="dek"></p>
+  </div>
+  <section class="tickets" id="tickets" aria-label="Select order"></section>
+  <div class="work">
+    <section class="board">
+      <div class="strip"><strong data-en="Proof table" data-zh="校样台">Proof table</strong><small>18 × 14 <span data-en="cells" data-zh="格">cells</span></small></div>
+      <div class="canvas"><svg id="drawing" viewBox="-1.6 -1.3 21.2 16.6" role="img" aria-labelledby="desc"></svg></div>
+      <div class="key"><span><i class="ink"></i><span id="black"></span></span><span><i class="loose"></i><span id="red"></span></span><span><i class="safe"></i><span id="green"></span></span></div>
+      <div class="count"><div><small id="count1"></small><b id="filled"></b></div><div><small id="count2"></small><b id="free"></b></div><div><small id="count3"></small><b id="delta"></b></div></div>
+    </section>
+    <section class="brief">
+      <div class="strip"><small id="ticket"></small><strong id="title"></strong></div>
+      <p id="body"></p>
+      <div class="result" id="result" role="status" aria-live="polite" aria-atomic="true"><strong id="state"></strong><span id="reason"></span></div>
+      <label for="rule" data-en="SVG fill &amp; contours" data-zh="SVG 填充和轮廓">SVG fill &amp; contours</label>
+      <select id="rule"></select>
+      <div class="strip"><label id="editsLabel" data-en="Try a paper bridge" data-zh="试放一条纸桥">Try a paper bridge</label><button class="link" id="reset" type="button" data-en="Reset art" data-zh="还原图样">Reset art</button></div>
+      <div id="edits" role="group" aria-labelledby="editsLabel"></div>
+      <div class="suggest" id="suggest"></div>
+    </section>
+  </div>
+  <details>
+    <summary data-en="Trace this order · archived evidence" data-zh="查看工单来源和核验记录">Trace this order · archived evidence</summary>
+    <p id="guide"></p>
+    <dl id="pins"></dl>
+    <a href="verification.json" data-en="Open CLI output" data-zh="查看核验结果文件">Open CLI output</a>
+    <a id="bundle" data-en="Open pack and receipts" data-zh="查看知识包与凭证">Open query receipt</a>
+    <a href="README.md" data-en="Reproduce locally" data-zh="本机复现说明">Reproduce locally</a>
+  </details>
+  <details>
+    <summary data-en="Compare the SVG renderer to the model" data-zh="对照浏览器和网格计算结果">Compare the SVG renderer to the model</summary>
+    <p id="native"></p><code id="path"></code>
+  </details>
+  <footer><span id="limits"></span><button id="print" type="button" data-en="Print proof" data-zh="打印校样">Print proof</button></footer>
+  <noscript>Enable local JavaScript to try this offline demonstration.</noscript>
+</main>
+<svg id="sampler" width="18" height="14" viewBox="0 0 18 14" aria-hidden="true"><path id="sample"></path></svg>
+<script src="geometry.js"></script>
+<script id="snapshot">
+// Generated snapshot. Run npm run verify to replay the archived receipts.
+globalThis.stencilDesk = {
+  "pin": {
+    "byteSha256": "6a80d77812aa72a2c9151482e61d0ef78707a2be5d855d160fa989f13d67380c",
+    "stateRoot": "sha256-a4b0bfb068612b8c1314527f43e04c3d04fedb50f0f2b3634281f42f82312dfb"
+  },
+  "desk": [
+    {
+      "spec": {
+        "ticket": "INK472",
+        "use": "print",
+        "width": 0,
+        "lanes": []
+      },
+      "title": "Print on paper",
+      "body": "Run the clean ring as a two-contour ink proof. Match the master exactly, keeping the entire centre unprinted. The centre can be isolated because the paper remains underneath the ink. Reject added bridges, a solid centre, and any lost edge cells.",
+      "objectId": "sha256-270b80f685c918c763d53e4183eb9aec202c8519e7adc0d2ef06ac091b4e3ad3",
+      "receipt": "qr_35efe2bec50d4b0192a9c7b3"
+    },
+    {
+      "spec": {
+        "ticket": "CUT815",
+        "use": "cut",
+        "width": 0,
+        "lanes": []
+      },
+      "title": "Cut without edits",
+      "body": "Make the same mark with a reusable, single-piece cut mask. Every piece of remaining sheet must reach an outer sheet edge by orthogonal steps. Preserve the full master. No bridges, loose inserts or edits are approved. Hold an impossible job for revised instructions.",
+      "objectId": "sha256-5c1a85ad939165e6fc127c95c7da6f3d942f7c2f87dc2581202a0721eb7856fd",
+      "receipt": "qr_6174d11bbde54a0fa83eff80"
+    },
+    {
+      "spec": {
+        "ticket": "REV204",
+        "use": "cut",
+        "width": 2,
+        "lanes": [
+          "north",
+          "west"
+        ]
+      },
+      "title": "Cut with a signed revision",
+      "body": "This revision permits one straight paper bridge across the top or left bar. Keep one complete two-cell-wide lane in the sheet. No other edits are allowed. Each cell of the retained sheet must connect to the frame by edge steps. Show all equally small options before the operator picks one.",
+      "objectId": "sha256-2cc09495629394c12d3c4c5ba6bbff8d83adb39bfa2587ff695702a1b1f2e3b9",
+      "receipt": "qr_3b59a31cd370431fa646166b"
+    },
+    {
+      "spec": {
+        "ticket": "ASK603",
+        "use": "unknown",
+        "width": null,
+        "lanes": []
+      },
+      "title": "Use not supplied",
+      "body": "The order mentions a ring and nothing about the process. Request the intended use and approval for any changes. Do not infer permission to print, cut or edit from another ticket.",
+      "objectId": "sha256-27b2416424a22579d9623dcbb40c59ab7c40b6a21a9e5ed89e48b3904aa40bb0",
+      "receipt": "qr_a8069634208345969f62a012"
+    }
+  ]
+};
+</script>
+<script>
+(() => {
+  'use strict';
+  const $=id=>document.getElementById(id);
+  const {desk,pin}=globalThis.stencilDesk;
+  const {W,H,svgArt,render,apply,judge,alternatives}=globalThis.r18;
+  let zh=navigator.language.toLowerCase().startsWith('zh');
+  let order=1,mode='even',edit='none';
+  const t=(en,cn)=>zh?cn:en;
+  const title=(d,i)=>t(d.title,['纸面印刷','原样镂空','允许加桥','用途待定'][i]);
+  const lines=[
+    '在整张纸上印出双轮廓方环。中心必须完全留白，图样必须与原稿逐格一致。纸张仍在油墨下方，中心可以被油墨包围。禁止加桥、填满中心或改动边缘。',
+    '用原图制作一体式镂空模板。所有保留的纸片都必须能沿格子共边连到外框。禁止加桥、使用独立内片或改图。无法满足时，先等客户修订。',
+    '本版允许在顶部或左侧指定位置保留一条两格宽的直纸桥。其余位置不能改。所有保留纸张必须通过共边连到外框。把改动最小的方案都交给操作员选择。',
+    '只知道要一个方环。先问清印刷还是镂空，以及能否改图。其他订单的授权对此单无效。'
+  ];
+  const reasons={
+    'print':['The ink matches the master. Paper supports the white centre.','印刷图样与原稿一致。整张纸能托住中心留白。'],
+    'need-use':['Ask which process is intended and which edits are allowed.','先问清用途和允许的改动范围。'],
+    'need-revision':['Get explicit bridge specifications.','需要明确的加桥规格。'],
+    'floating':['The centre would fall out. A corner touch cannot hold it in this model.','中心会脱落。在这个模型里，只碰到角也连不住。'],
+    'unapproved':['The artwork has changed without approval.','这张工单没有批准改图。'],
+    'extra-ink':['The inner contour filled in. Check the fill rule and direction.','中心被填满了，请检查填充规则和轮廓方向。'],
+    'wrong-bridge':['Connected, but the order calls for one complete two-cell bridge in an approved lane.','纸张连上了，但工单只允许指定位置的一条完整双格纸桥。'],
+    'bridge':['The sheet stays together and the bridge matches the revision.','纸张连成一体，纸桥符合修订工单。']
+  };
+  const editNames={none:['Original','不加桥'],north:['Top · 2','顶部双格'],west:['Left · 2','左侧双格'],
+                   thin:['Top · 1','顶部单格'],corner:['Corner','仅接触角'],both:['Both','两处都加']};
+  const presets={even:['Evenodd · same direction','奇偶填充 · 同向轮廓'],
+    opposite:['Nonzero · opposite directions','非零填充 · 反向轮廓'],same:['Nonzero · same direction','非零填充 · 同向轮廓']};
+  const slots=alternatives(desk[2].spec);
+  const put=(id,s)=>{$(id).textContent=s;};
+  const svg=(tag,attrs,parent=$('drawing'))=>{
+    const e=document.createElementNS('http://www.w3.org/2000/svg',tag);
+    for(const [k,v] of Object.entries(attrs)) e.setAttribute(k,String(v));
+    parent.appendChild(e); return e;
+  };
+  function makeButton(where,attr,run) {
+    const b=document.createElement('button'); b.type='button'; b.dataset.key=attr;
+    b.addEventListener('click',()=>{run(); refresh();}); $(where).appendChild(b); return b;
+  }
+  function choose(){
+    const tickets=$('tickets');
+    tickets.setAttribute('aria-label',t('Select order','选择工单'));
+    tickets.replaceChildren(); $('edits').replaceChildren(); $('rule').replaceChildren();
+    desk.forEach((d,i)=>{
+      const b=makeButton('tickets',String(i),()=>{order=i;});
+      const tag=document.createElement('small'); tag.textContent='0'+(i+1)+'  /  '+d.spec.ticket;
+      const name=document.createElement('b'); name.textContent=title(d,i); b.append(tag,name);
+    });
+    for(const [k,n] of Object.entries(editNames)) makeButton('edits',k,()=>{edit=k;}).textContent=t(...n);
+    for(const [k,n] of Object.entries(presets)) $('rule').add(new Option(t(...n),k));
+  }
+  function draw(mask,base,verdict,cut) {
+    const drawing=$('drawing'); drawing.replaceChildren();
+    svg('title',{id:'desc'}).textContent=t('R18, an 18 by 14 grid. ','R18，18 × 14 格。')+t(...reasons[verdict.reason]);
+    const defs=svg('defs',{}), hatch=svg('pattern',{id:'stripe',width:0.48,height:0.48,patternUnits:'userSpaceOnUse'},defs);
+    svg('rect',{width:0.48,height:0.48,fill:'#ffbe98'},hatch);
+    svg('path',{d:'M0 .48L.48 0',stroke:'#c96335','stroke-width':0.072},hatch);
+    svg('rect',{width:W,height:H,fill:'#fffef8',stroke:'#718780','stroke-width':0.04});
+    const lost=new Set(verdict.loose);
+    mask.forEach((black,i)=>{
+      const fill=black?'#162b30':cut&&lost.has(i)?'url(#stripe)':base[i]?'#abe6cf':null;
+      if(fill) svg('rect',{x:i%W,y:Math.floor(i/W),width:1.005,height:1.005,fill});
+    });
+    let grid='';
+    for(let x=1;x<W;x++) grid+='M'+x+' 0v'+H;
+    for(let y=1;y<H;y++) grid+='M0 '+y+'h'+W;
+    svg('path',{d:grid,stroke:'#7f9990','stroke-width':0.024,opacity:0.55});
+    const font={'font-size':0.49,'font-family':'Consolas,monospace','text-anchor':'middle',fill:'#48635c'};
+    for(let a=0;a<W;a++) svg('text',{...font,x:a+.5,y:-.42}).textContent=String(a);
+    for(let a=0;a<H;a++) svg('text',{...font,x:-.69,y:a+.67}).textContent=String(a);
+    if(cut&&lost.size) {
+      svg('rect',{x:6.04,y:6.41,width:5.92,height:1.18,rx:0.24,fill:'#7e310f'});
+      svg('text',{...font,x:9,y:7.21,fill:'#fff','font-size':0.58,'font-weight':700}).textContent=t('LOOSE · ','脱落 · ')+lost.size;
+    }
+  }
+  // Browser-native SVG check of the unedited source. No SVG files are imported.
+  function compare(){
+    const art=svgArt(mode), sample=$('sample');
+    put('path','<path fill-rule="'+art.rule+'" d="'+art.d+'"/>');
+    try {
+      let n=0,bad=0;
+      for(const entry of Object.keys(presets)) {
+        const {rule,d}=svgArt(entry); sample.setAttribute('d',d); sample.setAttribute('fill-rule',rule);
+        render(entry).forEach((b,i)=>{
+          const point=new DOMPoint(i%W+.5,Math.floor(i/W)+.5); n++;
+          if(sample.isPointInFill(point)!==b) bad++;
+        });
+      }
+      put('native',bad?t(bad+' mismatches. Hold this proof.',bad+' 处不一致，请暂停。'):
+        t(n+' of '+n+' cell centres match the browser across the three source paths, before edits.',
+          '改图前，三种轮廓的 '+n+' 个格心均与浏览器绘制结果一致。'));
+    } catch { put('native',t('Native SVG comparison unavailable in this viewer.','此浏览器无法核对 SVG。')); }
+  }
+
+  function refresh() {
+    const row=desk[order], spec=row.spec, cut=spec.use==='cut';
+    const base=render(mode),mask=apply(base,edit), r=judge(spec,mask);
+    for(const b of $('tickets').children) b.setAttribute('aria-pressed',String(b.dataset.key===String(order)));
+    for(const b of $('edits').children) b.setAttribute('aria-pressed',String(b.dataset.key===edit));
+    $('rule').value=mode; put('title',title(row,order)); put('ticket',spec.ticket);
+    put('body',t(row.body,lines[order]));
+    $('result').dataset.state=r.state;
+    put('state',t(r.state,{PASS:'通过',ASK:'待确认',HOLD:'暂停'}[r.state]));
+    put('reason',t(...reasons[r.reason]));
+    put('black',cut?t('Cut away','挖空'):t('Filled','填充'));
+    put('red',t('Loose paper','脱落纸片')); put('green',t('Edited cells','改动格'));
+    put('count1',cut?t('Hole cells','挖空'):t('Filled cells','填充'));
+    put('count2',cut?t('Loose cells','脱落'):t('Clear cells','留白'));
+    put('count3',t('From master','与原稿差异'));
+    put('filled',W*H-r.retained); put('free',cut?r.loose.length:r.retained);
+    put('delta',r.added.length+r.missing.length);
+    const notes=[
+      t('Compare with “Cut without edits” to see why the same ring can fail.','切到“原样镂空”，看同样的方环为什么无法通过。'),
+      t('No edit is allowed here. Switch to the signed revision to try a repair.','本工单不允许改图。试试“允许加桥”的修订工单。'),
+      mode==='same'?t('Restore the centre before searching for a bridge.','先恢复中心留白，再寻找纸桥。'):
+      t(slots.tried.toLocaleString('en')+' options checked on the clean ring. Equally small fixes are Top · 2 and Left · 2. Both change '+slots.best+' cells. Choose one.',
+        '已对原始方环检查 '+slots.tried+' 种改法。顶部双格和左侧双格都最省，各改 '+slots.best+' 格。请二选一。'),
+      t('No production choice follows from an incomplete ticket.','用途不明，暂不能批准生产。')
+    ];
+    put('suggest',notes[order]); draw(mask,base,r,cut);
+    $('pins').replaceChildren();
+    for(const [k,v] of [['Ticket',spec.ticket],['Receipt',row.receipt],['Object',row.objectId],['SHA-256',pin.byteSha256],['stateRoot',pin.stateRoot]]) {
+      const term=document.createElement('dt'), value=document.createElement('dd');
+      term.textContent=k; value.textContent=v; $('pins').append(term,value);
+    }
+    $('bundle').href='pack.json'; compare();
+  }
+  function localize(){
+    document.documentElement.lang=zh?'zh-Hans':'en';
+    for(const e of document.querySelectorAll('[data-en]')) e.textContent=t(e.dataset.en,e.dataset.zh);
+    put('lang',t('中文','English')); $('lang').lang=zh?'en':'zh-Hans';
+    $('lang').setAttribute('aria-label',t('切换到中文','Switch to English'));
+    put('dek',t('One ring, four shop orders. Switch the ticket without changing the art, then test a bridge. Only shared edges hold the paper together.',
+      '同一个方环，四张工单。保持图样不变，先换工单，再试着加一条纸桥。这个模型中，共边才算相连。'));
+    put('limits',t('Synthetic orders. This grid checks shape and connectivity only. No physical dimensions, blade or material model.',
+      '虚构工单，仅核对格子图形和连接关系。未模拟实际尺寸、刀具或材料强度。'));
+    put('guide',t('This local page uses a saved snapshot. Run npm run verify to replay the archived lookups. The receipt checks retrieval integrity. The grid rules decide the result.',
+      '本页使用保存的工单快照。可运行 npm run verify 复核归档的检索过程。凭证核对检索记录，格子规则负责校样判断。'));
+    choose(); refresh();
+  }
+  $('reset').addEventListener('click',()=>{mode='even'; edit='none';refresh();});
+  $('rule').addEventListener('change',()=>{mode=$('rule').value;refresh();});
+  $('lang').addEventListener('click',()=>{zh=!zh;localize();});
+  $('print').addEventListener('click',()=>window.print());
+  localize();
+})();
+</script>
+</html>
