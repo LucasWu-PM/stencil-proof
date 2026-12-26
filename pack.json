@@ -1,0 +1,577 @@
+{
+  "license": "Apache-2.0",
+  "pin": {
+    "byteSha256": "6a80d77812aa72a2c9151482e61d0ef78707a2be5d855d160fa989f13d67380c",
+    "stateRoot": "sha256-a4b0bfb068612b8c1314527f43e04c3d04fedb50f0f2b3634281f42f82312dfb"
+  },
+  "format": "orders.v5, base64 lines",
+  "image": [
+    "S05MT1Y1AAAFAAAAgAAAAEtOTE9TQjEAAQAAAAAAAADCJAAAAAAAAG8DAAAAAAAAXukqBwXYklq7",
+    "aq2rxjN5zp+LxiXQ0HN5vlxc3MuRlPmksL+waGErjBMUUn9D4Ew9BP7bUPDys2NCgfQvgjEt+wPT",
+    "q0i9B2Wl5uwfGgHvKMe2IWb6Vy+n88lsavqmOamdAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABLU0VHAQEAACoSAAAA",
+    "AAAA6EAZyhplYHTsuzUNOgD1DZkRoUUIA7DxYR2TKqzgeleIpGVieXRlc1iKc291cmNlOiBwYXBl",
+    "ci9wcm9vZi1wZW5kaW5nL1NLSUxMLm1kCmxvY2F0b3I6IGxpbmVzIDEtNAoKLS0tCm5hbWU6IHBy",
+    "b29mLXBlbmRpbmcKZGVzY3JpcHRpb246IFVzZSBub3Qgc3VwcGxpZWQgZm9yIHRoZSBSMTggcGFw",
+    "ZXIgcHJvb2YKLS0tYmlkeEdzaGEyNTYtMTYyNzRiNjhiY2JjMTRiYWNhZTRmNmY3ZDQ3NDhjMGQz",
+    "ZTNiNDFhOThjMWUwMDg2ZDFkOGYzYmQyNzkyM2UwNWRraW5kZWNodW5rZG1ldGGjZ2xvY2F0b3Jp",
+    "bGluZXMgMS00ZHBhdGh4HHBhcGVyL3Byb29mLXBlbmRpbmcvU0tJTEwubWRlc2NvcGVmc2tpbGxz",
+    "pGVieXRlc1iEc291cmNlOiBwYXBlci9wYXBlci1wcmludC9TS0lMTC5tZApsb2NhdG9yOiBsaW5l",
+    "cyAxLTQKCi0tLQpuYW1lOiBwYXBlci1wcmludApkZXNjcmlwdGlvbjogUHJpbnQgb24gcGFwZXIg",
+    "Zm9yIHRoZSBSMTggcGFwZXIgcHJvb2YKLS0tYmlkeEdzaGEyNTYtMWU0ODczMDZkMjU5YjdlNjRh",
+    "ZmJjNTM0MTM1MTkzMGI2MWYyOWE0Nzg5Nzk1NmRhYTRkYjBkY2I4ZjdlOWFhZmRraW5kZWNodW5r",
+    "ZG1ldGGjZ2xvY2F0b3JpbGluZXMgMS00ZHBhdGh4GnBhcGVyL3BhcGVyLXByaW50L1NLSUxMLm1k",
+    "ZXNjb3BlZnNraWxsc6RlYnl0ZXNYlnNvdXJjZTogcGFwZXIvYnJpZGdlLXJlbGVhc2UvU0tJTEwu",
+    "bWQKbG9jYXRvcjogbGluZXMgMS00CgotLS0KbmFtZTogYnJpZGdlLXJlbGVhc2UKZGVzY3JpcHRp",
+    "b246IEN1dCB3aXRoIGEgc2lnbmVkIHJldmlzaW9uIGZvciB0aGUgUjE4IHBhcGVyIHByb29mCi0t",
+    "LWJpZHhHc2hhMjU2LTIyMzU5MjY2NGE3NTg1NjljMDczOGUyMzM1NjI2MTZkODIxYjIyYjMyODEx",
+    "OGY5NDNlOGVmZjNjZjU1MDhiZjNka2luZGVjaHVua2RtZXRho2dsb2NhdG9yaWxpbmVzIDEtNGRw",
+    "YXRoeB1wYXBlci9icmlkZ2UtcmVsZWFzZS9TS0lMTC5tZGVzY29wZWZza2lsbHOkZWJ5dGVzWQKp",
+    "c291cmNlOiBwYXBlci9wYXBlci1wcmludC9TS0lMTC5tZApsb2NhdG9yOiBsaW5lcyA1LTEyCgoj",
+    "IElOSzQ3MiAvIFByaW50IG9uIHBhcGVyCk1vZGVsIFIxOC4gVXNlIHRoZSAxOCBieSAxNCBpbnRl",
+    "Z2VyIGdyaWQuIEZpbGxlZCBjZWxscyBhcmUgaW5rIGluIHByaW50LCBvciBlbXB0eSBob2xlcyB3",
+    "aGVuIGN1dC4KT3V0ZXIgcmVjdGFuZ2xlIFsyLDE2KSB4IFsyLDEyKS4gQ2xlYXIgY2VudHJlIFs1",
+    "LDEzKSB4IFs1LDkpLiBPcmlnaW4gaXMgdG9wIGxlZnQsIHkgZ29lcyBkb3duLgpUaGUgbm9ydGgg",
+    "bGFuZSBzcGFucyBbOCwxMCkgeCBbMiw1KS4gVGhlIHdlc3QgbGFuZSBzcGFucyBbMiw1KSB4IFs2",
+    "LDgpLgpSdW4gdGhlIGNsZWFuIHJpbmcgYXMgYSB0d28tY29udG91ciBpbmsgcHJvb2YuIE1hdGNo",
+    "IHRoZSBtYXN0ZXIgZXhhY3RseSwga2VlcGluZyB0aGUgZW50aXJlIGNlbnRyZSB1bnByaW50ZWQu",
+    "IFRoZSBjZW50cmUgY2FuIGJlIGlzb2xhdGVkIGJlY2F1c2UgdGhlIHBhcGVyIHJlbWFpbnMgdW5k",
+    "ZXJuZWF0aCB0aGUgaW5rLiBSZWplY3QgYWRkZWQgYnJpZGdlcywgYSBzb2xpZCBjZW50cmUsIGFu",
+    "ZCBhbnkgbG9zdCBlZGdlIGNlbGxzLgpTUEVDIHsidGlja2V0IjoiSU5LNDcyIiwidXNlIjoicHJp",
+    "bnQiLCJ3aWR0aCI6MCwibGFuZXMiOltdfQpTeW50aGV0aWMgb3JkZXIuIEFwYWNoZS0yLjAuYmlk",
+    "eEdzaGEyNTYtMjcwYjgwZjY4NWM5MThjNzYzZDUzZTQxODNlYjlhZWMyMDJjODUxOWU3YWRjMGQy",
+    "ZWYwNmFjMDkxYjRlM2FkM2RraW5kZWNodW5rZG1ldGGjZ2xvY2F0b3JqbGluZXMgNS0xMmRwYXRo",
+    "eBpwYXBlci9wYXBlci1wcmludC9TS0lMTC5tZGVzY29wZWZza2lsbHOkZWJ5dGVzWQJvc291cmNl",
+    "OiBwYXBlci9wcm9vZi1wZW5kaW5nL1NLSUxMLm1kCmxvY2F0b3I6IGxpbmVzIDUtMTIKCiMgQVNL",
+    "NjAzIC8gVXNlIG5vdCBzdXBwbGllZApNb2RlbCBSMTguIFVzZSB0aGUgMTggYnkgMTQgaW50ZWdl",
+    "ciBncmlkLiBGaWxsZWQgY2VsbHMgYXJlIGluayBpbiBwcmludCwgb3IgZW1wdHkgaG9sZXMgd2hl",
+    "biBjdXQuCk91dGVyIHJlY3RhbmdsZSBbMiwxNikgeCBbMiwxMikuIENsZWFyIGNlbnRyZSBbNSwx",
+    "MykgeCBbNSw5KS4gT3JpZ2luIGlzIHRvcCBsZWZ0LCB5IGdvZXMgZG93bi4KVGhlIG5vcnRoIGxh",
+    "bmUgc3BhbnMgWzgsMTApIHggWzIsNSkuIFRoZSB3ZXN0IGxhbmUgc3BhbnMgWzIsNSkgeCBbNiw4",
+    "KS4KVGhlIG9yZGVyIG1lbnRpb25zIGEgcmluZyBhbmQgbm90aGluZyBhYm91dCB0aGUgcHJvY2Vz",
+    "cy4gUmVxdWVzdCB0aGUgaW50ZW5kZWQgdXNlIGFuZCBhcHByb3ZhbCBmb3IgYW55IGNoYW5nZXMu",
+    "IERvIG5vdCBpbmZlciBwZXJtaXNzaW9uIHRvIHByaW50LCBjdXQgb3IgZWRpdCBmcm9tIGFub3Ro",
+    "ZXIgdGlja2V0LgpTUEVDIHsidGlja2V0IjoiQVNLNjAzIiwidXNlIjoidW5rbm93biIsIndpZHRo",
+    "IjpudWxsLCJsYW5lcyI6W119ClN5bnRoZXRpYyBvcmRlci4gQXBhY2hlLTIuMC5iaWR4R3NoYTI1",
+    "Ni0yN2IyNDE2NDI0YTIyNTc5ZDk2MjNkY2JiNDBjNTlhYjdjNDBiNmEyMWE5ZTVlZDg5ZTQ4YjM5",
+    "MDRhYTQwYmIwZGtpbmRlY2h1bmtkbWV0YaNnbG9jYXRvcmpsaW5lcyA1LTEyZHBhdGh4HHBhcGVy",
+    "L3Byb29mLXBlbmRpbmcvU0tJTEwubWRlc2NvcGVmc2tpbGxzpGVieXRlc1kC8HNvdXJjZTogcGFw",
+    "ZXIvYnJpZGdlLXJlbGVhc2UvU0tJTEwubWQKbG9jYXRvcjogbGluZXMgNS0xMgoKIyBSRVYyMDQg",
+    "LyBDdXQgd2l0aCBhIHNpZ25lZCByZXZpc2lvbgpNb2RlbCBSMTguIFVzZSB0aGUgMTggYnkgMTQg",
+    "aW50ZWdlciBncmlkLiBGaWxsZWQgY2VsbHMgYXJlIGluayBpbiBwcmludCwgb3IgZW1wdHkgaG9s",
+    "ZXMgd2hlbiBjdXQuCk91dGVyIHJlY3RhbmdsZSBbMiwxNikgeCBbMiwxMikuIENsZWFyIGNlbnRy",
+    "ZSBbNSwxMykgeCBbNSw5KS4gT3JpZ2luIGlzIHRvcCBsZWZ0LCB5IGdvZXMgZG93bi4KVGhlIG5v",
+    "cnRoIGxhbmUgc3BhbnMgWzgsMTApIHggWzIsNSkuIFRoZSB3ZXN0IGxhbmUgc3BhbnMgWzIsNSkg",
+    "eCBbNiw4KS4KVGhpcyByZXZpc2lvbiBwZXJtaXRzIG9uZSBzdHJhaWdodCBwYXBlciBicmlkZ2Ug",
+    "YWNyb3NzIHRoZSB0b3Agb3IgbGVmdCBiYXIuIEtlZXAgb25lIGNvbXBsZXRlIHR3by1jZWxsLXdp",
+    "ZGUgbGFuZSBpbiB0aGUgc2hlZXQuIE5vIG90aGVyIGVkaXRzIGFyZSBhbGxvd2VkLiBFYWNoIGNl",
+    "bGwgb2YgdGhlIHJldGFpbmVkIHNoZWV0IG11c3QgY29ubmVjdCB0byB0aGUgZnJhbWUgYnkgZWRn",
+    "ZSBzdGVwcy4gU2hvdyBhbGwgZXF1YWxseSBzbWFsbCBvcHRpb25zIGJlZm9yZSB0aGUgb3BlcmF0",
+    "b3IgcGlja3Mgb25lLgpTUEVDIHsidGlja2V0IjoiUkVWMjA0IiwidXNlIjoiY3V0Iiwid2lkdGgi",
+    "OjIsImxhbmVzIjpbIm5vcnRoIiwid2VzdCJdfQpTeW50aGV0aWMgb3JkZXIuIEFwYWNoZS0yLjAu",
+    "YmlkeEdzaGEyNTYtMmNjMDk0OTU2MjkzOTRjMTJkM2M0YzViYTZiYmZmOGQ4M2FkYjM5YmZhMjU4",
+    "N2ZmNjk1NzAyYTFiMWYyZTNiOWRraW5kZWNodW5rZG1ldGGjZ2xvY2F0b3JqbGluZXMgNS0xMmRw",
+    "YXRoeB1wYXBlci9icmlkZ2UtcmVsZWFzZS9TS0lMTC5tZGVzY29wZWZza2lsbHOkZWJ5dGVzWQK8",
+    "c291cmNlOiBwYXBlci9jdXQtZXhhY3QvU0tJTEwubWQKbG9jYXRvcjogbGluZXMgNS0xMgoKIyBD",
+    "VVQ4MTUgLyBDdXQgd2l0aG91dCBlZGl0cwpNb2RlbCBSMTguIFVzZSB0aGUgMTggYnkgMTQgaW50",
+    "ZWdlciBncmlkLiBGaWxsZWQgY2VsbHMgYXJlIGluayBpbiBwcmludCwgb3IgZW1wdHkgaG9sZXMg",
+    "d2hlbiBjdXQuCk91dGVyIHJlY3RhbmdsZSBbMiwxNikgeCBbMiwxMikuIENsZWFyIGNlbnRyZSBb",
+    "NSwxMykgeCBbNSw5KS4gT3JpZ2luIGlzIHRvcCBsZWZ0LCB5IGdvZXMgZG93bi4KVGhlIG5vcnRo",
+    "IGxhbmUgc3BhbnMgWzgsMTApIHggWzIsNSkuIFRoZSB3ZXN0IGxhbmUgc3BhbnMgWzIsNSkgeCBb",
+    "Niw4KS4KTWFrZSB0aGUgc2FtZSBtYXJrIHdpdGggYSByZXVzYWJsZSwgc2luZ2xlLXBpZWNlIGN1",
+    "dCBtYXNrLiBFdmVyeSBwaWVjZSBvZiByZW1haW5pbmcgc2hlZXQgbXVzdCByZWFjaCBhbiBvdXRl",
+    "ciBzaGVldCBlZGdlIGJ5IG9ydGhvZ29uYWwgc3RlcHMuIFByZXNlcnZlIHRoZSBmdWxsIG1hc3Rl",
+    "ci4gTm8gYnJpZGdlcywgbG9vc2UgaW5zZXJ0cyBvciBlZGl0cyBhcmUgYXBwcm92ZWQuIEhvbGQg",
+    "YW4gaW1wb3NzaWJsZSBqb2IgZm9yIHJldmlzZWQgaW5zdHJ1Y3Rpb25zLgpTUEVDIHsidGlja2V0",
+    "IjoiQ1VUODE1IiwidXNlIjoiY3V0Iiwid2lkdGgiOjAsImxhbmVzIjpbXX0KU3ludGhldGljIG9y",
+    "ZGVyLiBBcGFjaGUtMi4wLmJpZHhHc2hhMjU2LTVjMWE4NWFkOTM5MTY1ZTZmYzEyN2M5NWM3ZGE2",
+    "ZjNkOTQyZjdjMmY4N2RjMjU4MTIwMmEwNzIxZWI3ODU2ZmRka2luZGVjaHVua2RtZXRho2dsb2Nh",
+    "dG9yamxpbmVzIDUtMTJkcGF0aHgYcGFwZXIvY3V0LWV4YWN0L1NLSUxMLm1kZXNjb3BlZnNraWxs",
+    "c6RlYnl0ZXNYg3NvdXJjZTogcGFwZXIvY3V0LWV4YWN0L1NLSUxMLm1kCmxvY2F0b3I6IGxpbmVz",
+    "IDEtNAoKLS0tCm5hbWU6IGN1dC1leGFjdApkZXNjcmlwdGlvbjogQ3V0IHdpdGhvdXQgZWRpdHMg",
+    "Zm9yIHRoZSBSMTggcGFwZXIgcHJvb2YKLS0tYmlkeEdzaGEyNTYtZTBlMjZjMjE3ZTIwNTJmODQz",
+    "MzRhZTZhOTg4OGFjNWIxOWM1MTgwNjg3MGYwOWYwZWEyN2I3NmZjM2NlNzM2YWRraW5kZWNodW5r",
+    "ZG1ldGGjZ2xvY2F0b3JpbGluZXMgMS00ZHBhdGh4GHBhcGVyL2N1dC1leGFjdC9TS0lMTC5tZGVz",
+    "Y29wZWZza2lsbHNLU0VHAgEAACgRAAAAAAAAV7EcE26vM83tZlkZtj8dNE9GrZJNmaF0/yWJRRm4",
+    "byWIqmVhY3Rvcmlrbm9sby1ib3hsYWN0b3JDb3VudGVyBGJpZHhHc2hhMjU2LTAyODRmOThlNTE4",
+    "NWY3ZDc1MTRjZGQ2Njg3NmM0OWExYmVmZGVhODM4ODAwMGUzYTc4YzcxMjk0YzFjMjI5OWZka2lu",
+    "ZGxkb2N1bWVudC5wdXRncGFyZW50c4F4R3NoYTI1Ni04YTNhMGFlZjNmMzk3NzIxN2JkYTgzOWM0",
+    "Mjk1MmIzNWNkNWJhYThmZTIwNGZjOTRhMzQyOTE2M2Q0ZDFlOWZmZ3BheWxvYWR4R3NoYTI1Ni0y",
+    "NzBiODBmNjg1YzkxOGM3NjNkNTNlNDE4M2ViOWFlYzIwMmM4NTE5ZTdhZGMwZDJlZjA2YWMwOTFi",
+    "NGUzYWQzanByb3ZlbmFuY2WhaG9iamVjdElkeEdzaGEyNTYtMjcwYjgwZjY4NWM5MThjNzYzZDUz",
+    "ZTQxODNlYjlhZWMyMDJjODUxOWU3YWRjMGQyZWYwNmFjMDkxYjRlM2FkM2Z0YXJnZXR4R3NoYTI1",
+    "Ni0yNzBiODBmNjg1YzkxOGM3NjNkNTNlNDE4M2ViOWFlYzIwMmM4NTE5ZTdhZGMwZDJlZjA2YWMw",
+    "OTFiNGUzYWQzbXRyYW5zYWN0aW9uSWR4R3NoYTI1Ni04YTNhMGFlZjNmMzk3NzIxN2JkYTgzOWM0",
+    "Mjk1MmIzNWNkNWJhYThmZTIwNGZjOTRhMzQyOTE2M2Q0ZDFlOWZmZ3ZlcnNpb24BqmVhY3Rvcmlr",
+    "bm9sby1ib3hsYWN0b3JDb3VudGVyCGJpZHhHc2hhMjU2LTY5MjA4M2I0NDZiNDEzMDYzYmZmYjg1",
+    "OTQ2MmU2MWExZjRkZDA2ZGNhNTJjZjIzYjFlODI2ODBkYTM5OTkzZjBka2luZGxkb2N1bWVudC5w",
+    "dXRncGFyZW50c4F4R3NoYTI1Ni04YTNhMGFlZjNmMzk3NzIxN2JkYTgzOWM0Mjk1MmIzNWNkNWJh",
+    "YThmZTIwNGZjOTRhMzQyOTE2M2Q0ZDFlOWZmZ3BheWxvYWR4R3NoYTI1Ni1lMGUyNmMyMTdlMjA1",
+    "MmY4NDMzNGFlNmE5ODg4YWM1YjE5YzUxODA2ODcwZjA5ZjBlYTI3Yjc2ZmMzY2U3MzZhanByb3Zl",
+    "bmFuY2WhaG9iamVjdElkeEdzaGEyNTYtZTBlMjZjMjE3ZTIwNTJmODQzMzRhZTZhOTg4OGFjNWIx",
+    "OWM1MTgwNjg3MGYwOWYwZWEyN2I3NmZjM2NlNzM2YWZ0YXJnZXR4R3NoYTI1Ni1lMGUyNmMyMTdl",
+    "MjA1MmY4NDMzNGFlNmE5ODg4YWM1YjE5YzUxODA2ODcwZjA5ZjBlYTI3Yjc2ZmMzY2U3MzZhbXRy",
+    "YW5zYWN0aW9uSWR4R3NoYTI1Ni04YTNhMGFlZjNmMzk3NzIxN2JkYTgzOWM0Mjk1MmIzNWNkNWJh",
+    "YThmZTIwNGZjOTRhMzQyOTE2M2Q0ZDFlOWZmZ3ZlcnNpb24BqmVhY3Rvcmlrbm9sby1ib3hsYWN0",
+    "b3JDb3VudGVyBmJpZHhHc2hhMjU2LTdiYzY5YzVjMGM5YjkyZGUzZGNiY2Y1YWIwNTIzN2JlMmU1",
+    "NjEyMDk5ZWZkY2RhZjgwY2UxOTU1NTVjNDIwZDhka2luZGxkb2N1bWVudC5wdXRncGFyZW50c4F4",
+    "R3NoYTI1Ni04YTNhMGFlZjNmMzk3NzIxN2JkYTgzOWM0Mjk1MmIzNWNkNWJhYThmZTIwNGZjOTRh",
+    "MzQyOTE2M2Q0ZDFlOWZmZ3BheWxvYWR4R3NoYTI1Ni0yY2MwOTQ5NTYyOTM5NGMxMmQzYzRjNWJh",
+    "NmJiZmY4ZDgzYWRiMzliZmEyNTg3ZmY2OTU3MDJhMWIxZjJlM2I5anByb3ZlbmFuY2WhaG9iamVj",
+    "dElkeEdzaGEyNTYtMmNjMDk0OTU2MjkzOTRjMTJkM2M0YzViYTZiYmZmOGQ4M2FkYjM5YmZhMjU4",
+    "N2ZmNjk1NzAyYTFiMWYyZTNiOWZ0YXJnZXR4R3NoYTI1Ni0yY2MwOTQ5NTYyOTM5NGMxMmQzYzRj",
+    "NWJhNmJiZmY4ZDgzYWRiMzliZmEyNTg3ZmY2OTU3MDJhMWIxZjJlM2I5bXRyYW5zYWN0aW9uSWR4",
+    "R3NoYTI1Ni04YTNhMGFlZjNmMzk3NzIxN2JkYTgzOWM0Mjk1MmIzNWNkNWJhYThmZTIwNGZjOTRh",
+    "MzQyOTE2M2Q0ZDFlOWZmZ3ZlcnNpb24BqmVhY3Rvcmlrbm9sby1ib3hsYWN0b3JDb3VudGVyA2Jp",
+    "ZHhHc2hhMjU2LTgxMTEwODU4MTVmYmViM2I5YjFhY2JhMDI2ODA4OWZiZmE0MDkwNjJmYTQ5NTZj",
+    "M2VlMWI1Y2YwYTA4Yzk2OGFka2luZGxkb2N1bWVudC5wdXRncGFyZW50c4F4R3NoYTI1Ni04YTNh",
+    "MGFlZjNmMzk3NzIxN2JkYTgzOWM0Mjk1MmIzNWNkNWJhYThmZTIwNGZjOTRhMzQyOTE2M2Q0ZDFl",
+    "OWZmZ3BheWxvYWR4R3NoYTI1Ni0yMjM1OTI2NjRhNzU4NTY5YzA3MzhlMjMzNTYyNjE2ZDgyMWIy",
+    "MmIzMjgxMThmOTQzZThlZmYzY2Y1NTA4YmYzanByb3ZlbmFuY2WhaG9iamVjdElkeEdzaGEyNTYt",
+    "MjIzNTkyNjY0YTc1ODU2OWMwNzM4ZTIzMzU2MjYxNmQ4MjFiMjJiMzI4MTE4Zjk0M2U4ZWZmM2Nm",
+    "NTUwOGJmM2Z0YXJnZXR4R3NoYTI1Ni0yMjM1OTI2NjRhNzU4NTY5YzA3MzhlMjMzNTYyNjE2ZDgy",
+    "MWIyMmIzMjgxMThmOTQzZThlZmYzY2Y1NTA4YmYzbXRyYW5zYWN0aW9uSWR4R3NoYTI1Ni04YTNh",
+    "MGFlZjNmMzk3NzIxN2JkYTgzOWM0Mjk1MmIzNWNkNWJhYThmZTIwNGZjOTRhMzQyOTE2M2Q0ZDFl",
+    "OWZmZ3ZlcnNpb24BqmVhY3Rvcmlrbm9sby1ib3hsYWN0b3JDb3VudGVyAmJpZHhHc2hhMjU2LThl",
+    "YzFlNGQ2ZWY2MzI4NmZmNDRiNmNiZGNiODNlMTE4Njk4ZjRkZGIyYjhiNjc1NzhiZjdmMDdmNzEx",
+    "OGU2NzZka2luZGxkb2N1bWVudC5wdXRncGFyZW50c4F4R3NoYTI1Ni04YTNhMGFlZjNmMzk3NzIx",
+    "N2JkYTgzOWM0Mjk1MmIzNWNkNWJhYThmZTIwNGZjOTRhMzQyOTE2M2Q0ZDFlOWZmZ3BheWxvYWR4",
+    "R3NoYTI1Ni0xZTQ4NzMwNmQyNTliN2U2NGFmYmM1MzQxMzUxOTMwYjYxZjI5YTQ3ODk3OTU2ZGFh",
+    "NGRiMGRjYjhmN2U5YWFmanByb3ZlbmFuY2WhaG9iamVjdElkeEdzaGEyNTYtMWU0ODczMDZkMjU5",
+    "YjdlNjRhZmJjNTM0MTM1MTkzMGI2MWYyOWE0Nzg5Nzk1NmRhYTRkYjBkY2I4ZjdlOWFhZmZ0YXJn",
+    "ZXR4R3NoYTI1Ni0xZTQ4NzMwNmQyNTliN2U2NGFmYmM1MzQxMzUxOTMwYjYxZjI5YTQ3ODk3OTU2",
+    "ZGFhNGRiMGRjYjhmN2U5YWFmbXRyYW5zYWN0aW9uSWR4R3NoYTI1Ni04YTNhMGFlZjNmMzk3NzIx",
+    "N2JkYTgzOWM0Mjk1MmIzNWNkNWJhYThmZTIwNGZjOTRhMzQyOTE2M2Q0ZDFlOWZmZ3ZlcnNpb24B",
+    "qmVhY3Rvcmlrbm9sby1ib3hsYWN0b3JDb3VudGVyAWJpZHhHc2hhMjU2LWEyN2M0ODUzYzcyOTIz",
+    "YzYyNTNmM2E1Mzc3OWQ3MWFjYzQwYzM2MWE1NDI2ZmFhYTMzMGNiYWQ1NTZhMzA2NDdka2luZGxk",
+    "b2N1bWVudC5wdXRncGFyZW50c4BncGF5bG9hZHhHc2hhMjU2LTE2Mjc0YjY4YmNiYzE0YmFjYWU0",
+    "ZjZmN2Q0NzQ4YzBkM2UzYjQxYTk4YzFlMDA4NmQxZDhmM2JkMjc5MjNlMDVqcHJvdmVuYW5jZaFo",
+    "b2JqZWN0SWR4R3NoYTI1Ni0xNjI3NGI2OGJjYmMxNGJhY2FlNGY2ZjdkNDc0OGMwZDNlM2I0MWE5",
+    "OGMxZTAwODZkMWQ4ZjNiZDI3OTIzZTA1ZnRhcmdldHhHc2hhMjU2LTE2Mjc0YjY4YmNiYzE0YmFj",
+    "YWU0ZjZmN2Q0NzQ4YzBkM2UzYjQxYTk4YzFlMDA4NmQxZDhmM2JkMjc5MjNlMDVtdHJhbnNhY3Rp",
+    "b25JZHhHc2hhMjU2LThhM2EwYWVmM2YzOTc3MjE3YmRhODM5YzQyOTUyYjM1Y2Q1YmFhOGZlMjA0",
+    "ZmM5NGEzNDI5MTYzZDRkMWU5ZmZndmVyc2lvbgGqZWFjdG9yaWtub2xvLWJveGxhY3RvckNvdW50",
+    "ZXIFYmlkeEdzaGEyNTYtZjVhOTllMjI5YWIxMzYyNTNlZGQ0YmRlOGU1Y2UyOWE3YWU5ODU3ZDlk",
+    "N2EzNWI5ZWRkNGVmMmMxYmFmYTY0YmRraW5kbGRvY3VtZW50LnB1dGdwYXJlbnRzgXhHc2hhMjU2",
+    "LThhM2EwYWVmM2YzOTc3MjE3YmRhODM5YzQyOTUyYjM1Y2Q1YmFhOGZlMjA0ZmM5NGEzNDI5MTYz",
+    "ZDRkMWU5ZmZncGF5bG9hZHhHc2hhMjU2LTI3YjI0MTY0MjRhMjI1NzlkOTYyM2RjYmI0MGM1OWFi",
+    "N2M0MGI2YTIxYTllNWVkODllNDhiMzkwNGFhNDBiYjBqcHJvdmVuYW5jZaFob2JqZWN0SWR4R3No",
+    "YTI1Ni0yN2IyNDE2NDI0YTIyNTc5ZDk2MjNkY2JiNDBjNTlhYjdjNDBiNmEyMWE5ZTVlZDg5ZTQ4",
+    "YjM5MDRhYTQwYmIwZnRhcmdldHhHc2hhMjU2LTI3YjI0MTY0MjRhMjI1NzlkOTYyM2RjYmI0MGM1",
+    "OWFiN2M0MGI2YTIxYTllNWVkODllNDhiMzkwNGFhNDBiYjBtdHJhbnNhY3Rpb25JZHhHc2hhMjU2",
+    "LThhM2EwYWVmM2YzOTc3MjE3YmRhODM5YzQyOTUyYjM1Y2Q1YmFhOGZlMjA0ZmM5NGEzNDI5MTYz",
+    "ZDRkMWU5ZmZndmVyc2lvbgGqZWFjdG9yaWtub2xvLWJveGxhY3RvckNvdW50ZXIHYmlkeEdzaGEy",
+    "NTYtZmFlNDFlZDlmODVlZDdjMDIzYjI2ZDgzYTQzNWM4MTE1ODY1ZjVjMjk3MDZjZTQyODIyZmY1",
+    "NWFiNTBiMzVmY2RraW5kbGRvY3VtZW50LnB1dGdwYXJlbnRzgXhHc2hhMjU2LThhM2EwYWVmM2Yz",
+    "OTc3MjE3YmRhODM5YzQyOTUyYjM1Y2Q1YmFhOGZlMjA0ZmM5NGEzNDI5MTYzZDRkMWU5ZmZncGF5",
+    "bG9hZHhHc2hhMjU2LTVjMWE4NWFkOTM5MTY1ZTZmYzEyN2M5NWM3ZGE2ZjNkOTQyZjdjMmY4N2Rj",
+    "MjU4MTIwMmEwNzIxZWI3ODU2ZmRqcHJvdmVuYW5jZaFob2JqZWN0SWR4R3NoYTI1Ni01YzFhODVh",
+    "ZDkzOTE2NWU2ZmMxMjdjOTVjN2RhNmYzZDk0MmY3YzJmODdkYzI1ODEyMDJhMDcyMWViNzg1NmZk",
+    "ZnRhcmdldHhHc2hhMjU2LTVjMWE4NWFkOTM5MTY1ZTZmYzEyN2M5NWM3ZGE2ZjNkOTQyZjdjMmY4",
+    "N2RjMjU4MTIwMmEwNzIxZWI3ODU2ZmRtdHJhbnNhY3Rpb25JZHhHc2hhMjU2LThhM2EwYWVmM2Yz",
+    "OTc3MjE3YmRhODM5YzQyOTUyYjM1Y2Q1YmFhOGZlMjA0ZmM5NGEzNDI5MTYzZDRkMWU5ZmZndmVy",
+    "c2lvbgFLU0VHAwEAAD8DAAAAAAAATGb/gJHgYoTu/F05eEQP3yS31phNpPmXNWvAtagprTytZWFj",
+    "dG9yaWtub2xvLWJveGlldmVudFJvb3R4R3NoYTI1Ni03NTYwOWMyYzQwNGQzYTJjMjdkMDk5ZjU3",
+    "YjY1YzdhYjY2ZTY4NDI0OTJjZmUxMzZjNTYwNmM4YTI0MWFlMDJkcmV2ZW50U2VnbWVudERpZ2Vz",
+    "dHhHc2hhMjU2LTU3YjExYzEzNmVhZjMzY2RlZDY2NTkxOWI2M2YxZDM0NGY0NmFkOTI0ZDk5YTE3",
+    "NGZmMjU4OTQ1MTliODZmMjVqb2JqZWN0Um9vdHhHc2hhMjU2LWVhNjY3N2UxOTU2MjAyOTE4MGY4",
+    "Y2JmNTllYjY4ODQ4ZmY4ZWVjZjk4ZGJjZjY0YjM5MWM2Nzk3OGJmNmFhZmJzb2JqZWN0U2VnbWVu",
+    "dERpZ2VzdHhHc2hhMjU2LWU4NDAxOWNhMWE2NTYwNzRlY2JiMzUwZDNhMDBmNTBkOTkxMWExNDUw",
+    "ODAzYjBmMTYxMWQ5MzJhYWNlMDdhNTdncGFyZW50c4BqcG9saWN5Um9vdHhHc2hhMjU2LWY4YTIy",
+    "YTVmMWNjMzcwMGFmMTUwNTYzNDNiYTgzNzJjODA5MjdmZTVjNjE4YmQ2OWE5ZmZlYjQ2NjA4ZGYz",
+    "MzZvcnVudGltZUNvbnRyYWN0eEdzaGEyNTYtMjFjMTRjYmY5MTM5YjdjYjMxODZlOTA4MTY2ODY2",
+    "OGE3ZGFiNzYyZjQ5MGExMWM0YTg2YmVkNWMwZWFkMmNhOGpzY2hlbWFSb290eEdzaGEyNTYtYmFi",
+    "YWY2NGMxYzBlNjczNDExNTA0YjlkMDE1ZjYyZTcyM2I5MDU4MDM1YjdkNWU1Njc4YmJiMzAxNjNh",
+    "NWU4NmhzZXF1ZW5jZQFvdHJhbnNhY3Rpb25Sb290eEdzaGEyNTYtMTcxNTFiYzM5MTU5YzU3M2Qy",
+    "NGY4YjI3OTI2ZmUyM2I0YjFjZmE3YmIyNGIzYmE0M2IyZDE5MWY3MDAxYWFmNGd2ZXJzaW9uAWV2",
+    "aWV3c6FnbGV4aWNhbHhHc2hhMjU2LTQ5NzFiNTJiZGE5MTFhNzcwNzVkZTdkOGYxODM3MjhlZTI4",
+    "MDU2NjVmNTQwNzk0YzMzYWQwODMwZGI4ZGRjMTQ="
+  ],
+  "bundles": {
+    "INK472": {
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "pack": {
+        "byteSha256": "6a80d77812aa72a2c9151482e61d0ef78707a2be5d855d160fa989f13d67380c",
+        "stateRoot": "sha256-a4b0bfb068612b8c1314527f43e04c3d04fedb50f0f2b3634281f42f82312dfb"
+      },
+      "principal": "box:reader",
+      "policy": {
+        "version": 1,
+        "default": "deny",
+        "rules": [
+          {
+            "effect": "allow",
+            "action": "query",
+            "principal": "box:reader",
+            "kind": "chunk"
+          },
+          {
+            "effect": "allow",
+            "action": "read",
+            "principal": "box:reader",
+            "kind": "chunk"
+          }
+        ]
+      },
+      "redacted": {
+        "caller": true
+      },
+      "receipt": {
+        "version": "openclaw-knolo-query-v1",
+        "receiptId": "qr_35efe2bec50d4b0192a9c7b3",
+        "createdAt": "2026-12-26T09:56:08.885Z",
+        "imageId": "tickets",
+        "byteSha256": "6a80d77812aa72a2c9151482e61d0ef78707a2be5d855d160fa989f13d67380c",
+        "stateRoot": "sha256-a4b0bfb068612b8c1314527f43e04c3d04fedb50f0f2b3634281f42f82312dfb",
+        "query": "INK472",
+        "match": "all",
+        "hitCount": 1,
+        "durationMs": 8,
+        "queryResult": {
+          "version": 1,
+          "stateRoot": "sha256-a4b0bfb068612b8c1314527f43e04c3d04fedb50f0f2b3634281f42f82312dfb",
+          "plan": {
+            "version": 1,
+            "source": "knowledge-image-v5",
+            "kind": "chunk",
+            "filters": [],
+            "search": null,
+            "limit": 3,
+            "textQuery": {
+              "mode": "all",
+              "terms": [
+                {
+                  "text": "ink472",
+                  "phrase": false
+                }
+              ],
+              "rank": "relevance"
+            }
+          },
+          "planRoot": "sha256-8786098e85c1d9b0f27f35d25a26e413242aa3356dc66dfc3cf6f0b50ec29fe9",
+          "hits": [
+            {
+              "objectId": "sha256-270b80f685c918c763d53e4183eb9aec202c8519e7adc0d2ef06ac091b4e3ad3",
+              "kind": "chunk"
+            }
+          ],
+          "resultRoot": "sha256-64a532e4efdc6006f2bd7da98da0bcc1668db1189375442181f7a37539b593ab"
+        },
+        "authorization": {
+          "version": 1,
+          "stateRoot": "sha256-a4b0bfb068612b8c1314527f43e04c3d04fedb50f0f2b3634281f42f82312dfb",
+          "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+          "planRoot": "sha256-8786098e85c1d9b0f27f35d25a26e413242aa3356dc66dfc3cf6f0b50ec29fe9",
+          "principal": "box:reader",
+          "action": "query",
+          "decision": "allow",
+          "allowedHits": [
+            {
+              "objectId": "sha256-270b80f685c918c763d53e4183eb9aec202c8519e7adc0d2ef06ac091b4e3ad3",
+              "kind": "chunk"
+            }
+          ],
+          "deniedHits": [],
+          "authorizationRoot": "sha256-d63dd3b734f12ea6174e4e96f1da63b813dd99f50834d7d0588786f4d0d96d88"
+        },
+        "returned": [
+          {
+            "objectId": "sha256-270b80f685c918c763d53e4183eb9aec202c8519e7adc0d2ef06ac091b4e3ad3",
+            "start": 0,
+            "end": 681
+          }
+        ]
+      }
+    },
+    "CUT815": {
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "pack": {
+        "byteSha256": "6a80d77812aa72a2c9151482e61d0ef78707a2be5d855d160fa989f13d67380c",
+        "stateRoot": "sha256-a4b0bfb068612b8c1314527f43e04c3d04fedb50f0f2b3634281f42f82312dfb"
+      },
+      "principal": "box:reader",
+      "policy": {
+        "version": 1,
+        "default": "deny",
+        "rules": [
+          {
+            "effect": "allow",
+            "action": "query",
+            "principal": "box:reader",
+            "kind": "chunk"
+          },
+          {
+            "effect": "allow",
+            "action": "read",
+            "principal": "box:reader",
+            "kind": "chunk"
+          }
+        ]
+      },
+      "redacted": {
+        "caller": true
+      },
+      "receipt": {
+        "version": "openclaw-knolo-query-v1",
+        "receiptId": "qr_6174d11bbde54a0fa83eff80",
+        "createdAt": "2026-12-26T09:56:09.418Z",
+        "imageId": "tickets",
+        "byteSha256": "6a80d77812aa72a2c9151482e61d0ef78707a2be5d855d160fa989f13d67380c",
+        "stateRoot": "sha256-a4b0bfb068612b8c1314527f43e04c3d04fedb50f0f2b3634281f42f82312dfb",
+        "query": "CUT815",
+        "match": "all",
+        "hitCount": 1,
+        "durationMs": 4,
+        "queryResult": {
+          "version": 1,
+          "stateRoot": "sha256-a4b0bfb068612b8c1314527f43e04c3d04fedb50f0f2b3634281f42f82312dfb",
+          "plan": {
+            "version": 1,
+            "source": "knowledge-image-v5",
+            "kind": "chunk",
+            "filters": [],
+            "search": null,
+            "limit": 3,
+            "textQuery": {
+              "mode": "all",
+              "terms": [
+                {
+                  "text": "cut815",
+                  "phrase": false
+                }
+              ],
+              "rank": "relevance"
+            }
+          },
+          "planRoot": "sha256-531cf17f6f524af10c3dc567542d4e2085ded7405f6268a8cf0b8964d2a1962f",
+          "hits": [
+            {
+              "objectId": "sha256-5c1a85ad939165e6fc127c95c7da6f3d942f7c2f87dc2581202a0721eb7856fd",
+              "kind": "chunk"
+            }
+          ],
+          "resultRoot": "sha256-93fbed49572c9313c9eb744e2c5d4e314a7d90849fa582fdc2ae04e43fea2398"
+        },
+        "authorization": {
+          "version": 1,
+          "stateRoot": "sha256-a4b0bfb068612b8c1314527f43e04c3d04fedb50f0f2b3634281f42f82312dfb",
+          "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+          "planRoot": "sha256-531cf17f6f524af10c3dc567542d4e2085ded7405f6268a8cf0b8964d2a1962f",
+          "principal": "box:reader",
+          "action": "query",
+          "decision": "allow",
+          "allowedHits": [
+            {
+              "objectId": "sha256-5c1a85ad939165e6fc127c95c7da6f3d942f7c2f87dc2581202a0721eb7856fd",
+              "kind": "chunk"
+            }
+          ],
+          "deniedHits": [],
+          "authorizationRoot": "sha256-a608170ffc41deb47f022c9ab2a969c1b4cddf9bda5e73431c0c5e12df88cdea"
+        },
+        "returned": [
+          {
+            "objectId": "sha256-5c1a85ad939165e6fc127c95c7da6f3d942f7c2f87dc2581202a0721eb7856fd",
+            "start": 0,
+            "end": 700
+          }
+        ]
+      }
+    },
+    "REV204": {
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "pack": {
+        "byteSha256": "6a80d77812aa72a2c9151482e61d0ef78707a2be5d855d160fa989f13d67380c",
+        "stateRoot": "sha256-a4b0bfb068612b8c1314527f43e04c3d04fedb50f0f2b3634281f42f82312dfb"
+      },
+      "principal": "box:reader",
+      "policy": {
+        "version": 1,
+        "default": "deny",
+        "rules": [
+          {
+            "effect": "allow",
+            "action": "query",
+            "principal": "box:reader",
+            "kind": "chunk"
+          },
+          {
+            "effect": "allow",
+            "action": "read",
+            "principal": "box:reader",
+            "kind": "chunk"
+          }
+        ]
+      },
+      "redacted": {
+        "caller": true
+      },
+      "receipt": {
+        "version": "openclaw-knolo-query-v1",
+        "receiptId": "qr_3b59a31cd370431fa646166b",
+        "createdAt": "2026-12-26T09:56:09.956Z",
+        "imageId": "tickets",
+        "byteSha256": "6a80d77812aa72a2c9151482e61d0ef78707a2be5d855d160fa989f13d67380c",
+        "stateRoot": "sha256-a4b0bfb068612b8c1314527f43e04c3d04fedb50f0f2b3634281f42f82312dfb",
+        "query": "REV204",
+        "match": "all",
+        "hitCount": 1,
+        "durationMs": 5,
+        "queryResult": {
+          "version": 1,
+          "stateRoot": "sha256-a4b0bfb068612b8c1314527f43e04c3d04fedb50f0f2b3634281f42f82312dfb",
+          "plan": {
+            "version": 1,
+            "source": "knowledge-image-v5",
+            "kind": "chunk",
+            "filters": [],
+            "search": null,
+            "limit": 3,
+            "textQuery": {
+              "mode": "all",
+              "terms": [
+                {
+                  "text": "rev204",
+                  "phrase": false
+                }
+              ],
+              "rank": "relevance"
+            }
+          },
+          "planRoot": "sha256-060827c27f37cf3da08c0d3f0fae196a989ee4a7d49f021c7f67284a82692871",
+          "hits": [
+            {
+              "objectId": "sha256-2cc09495629394c12d3c4c5ba6bbff8d83adb39bfa2587ff695702a1b1f2e3b9",
+              "kind": "chunk"
+            }
+          ],
+          "resultRoot": "sha256-803f86cd7deac6e07105a7d1049b58a3e71003bda789e53a594d346a57d3ca48"
+        },
+        "authorization": {
+          "version": 1,
+          "stateRoot": "sha256-a4b0bfb068612b8c1314527f43e04c3d04fedb50f0f2b3634281f42f82312dfb",
+          "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+          "planRoot": "sha256-060827c27f37cf3da08c0d3f0fae196a989ee4a7d49f021c7f67284a82692871",
+          "principal": "box:reader",
+          "action": "query",
+          "decision": "allow",
+          "allowedHits": [
+            {
+              "objectId": "sha256-2cc09495629394c12d3c4c5ba6bbff8d83adb39bfa2587ff695702a1b1f2e3b9",
+              "kind": "chunk"
+            }
+          ],
+          "deniedHits": [],
+          "authorizationRoot": "sha256-2c1a0ab340de6c0fb95b2d6c05cda7051089ffec815ffbeb7da8f37c6d9f4d8a"
+        },
+        "returned": [
+          {
+            "objectId": "sha256-2cc09495629394c12d3c4c5ba6bbff8d83adb39bfa2587ff695702a1b1f2e3b9",
+            "start": 0,
+            "end": 752
+          }
+        ]
+      }
+    },
+    "ASK603": {
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "pack": {
+        "byteSha256": "6a80d77812aa72a2c9151482e61d0ef78707a2be5d855d160fa989f13d67380c",
+        "stateRoot": "sha256-a4b0bfb068612b8c1314527f43e04c3d04fedb50f0f2b3634281f42f82312dfb"
+      },
+      "principal": "box:reader",
+      "policy": {
+        "version": 1,
+        "default": "deny",
+        "rules": [
+          {
+            "effect": "allow",
+            "action": "query",
+            "principal": "box:reader",
+            "kind": "chunk"
+          },
+          {
+            "effect": "allow",
+            "action": "read",
+            "principal": "box:reader",
+            "kind": "chunk"
+          }
+        ]
+      },
+      "redacted": {
+        "caller": true
+      },
+      "receipt": {
+        "version": "openclaw-knolo-query-v1",
+        "receiptId": "qr_a8069634208345969f62a012",
+        "createdAt": "2026-12-26T09:56:10.479Z",
+        "imageId": "tickets",
+        "byteSha256": "6a80d77812aa72a2c9151482e61d0ef78707a2be5d855d160fa989f13d67380c",
+        "stateRoot": "sha256-a4b0bfb068612b8c1314527f43e04c3d04fedb50f0f2b3634281f42f82312dfb",
+        "query": "ASK603",
+        "match": "all",
+        "hitCount": 1,
+        "durationMs": 4,
+        "queryResult": {
+          "version": 1,
+          "stateRoot": "sha256-a4b0bfb068612b8c1314527f43e04c3d04fedb50f0f2b3634281f42f82312dfb",
+          "plan": {
+            "version": 1,
+            "source": "knowledge-image-v5",
+            "kind": "chunk",
+            "filters": [],
+            "search": null,
+            "limit": 3,
+            "textQuery": {
+              "mode": "all",
+              "terms": [
+                {
+                  "text": "ask603",
+                  "phrase": false
+                }
+              ],
+              "rank": "relevance"
+            }
+          },
+          "planRoot": "sha256-93ba552645356ee576de930c32218c48f1a43506be34e0540c9578e6a2ba1c39",
+          "hits": [
+            {
+              "objectId": "sha256-27b2416424a22579d9623dcbb40c59ab7c40b6a21a9e5ed89e48b3904aa40bb0",
+              "kind": "chunk"
+            }
+          ],
+          "resultRoot": "sha256-8f4d2c15250266c976400010e9c5f2f29ece6b9110cd36e67ff85664559eaa00"
+        },
+        "authorization": {
+          "version": 1,
+          "stateRoot": "sha256-a4b0bfb068612b8c1314527f43e04c3d04fedb50f0f2b3634281f42f82312dfb",
+          "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+          "planRoot": "sha256-93ba552645356ee576de930c32218c48f1a43506be34e0540c9578e6a2ba1c39",
+          "principal": "box:reader",
+          "action": "query",
+          "decision": "allow",
+          "allowedHits": [
+            {
+              "objectId": "sha256-27b2416424a22579d9623dcbb40c59ab7c40b6a21a9e5ed89e48b3904aa40bb0",
+              "kind": "chunk"
+            }
+          ],
+          "deniedHits": [],
+          "authorizationRoot": "sha256-18f70a64993e94ff84d27b5581305fef8096d3683c05a7a0dac0dd82d8331de1"
+        },
+        "returned": [
+          {
+            "objectId": "sha256-27b2416424a22579d9623dcbb40c59ab7c40b6a21a9e5ed89e48b3904aa40bb0",
+            "start": 0,
+            "end": 623
+          }
+        ]
+      }
+    }
+  }
+}
